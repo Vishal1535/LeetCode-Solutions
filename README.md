@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Tree
 |  |
 | ------- |
@@ -200,10 +202,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Complete Knapsack
 |  |
 | ------- |
