@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0120-triangle](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0198-house-robber) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0290-word-pattern](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0415-add-strings) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0199-binary-tree-right-side-view](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0572-subtree-of-another-tree](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0572-subtree-of-another-tree) |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
 ## Stack
 |  |
 | ------- |
@@ -239,4 +243,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0415-add-strings) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
