@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0443-string-compression) |
 ## Binary Search
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0415-add-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0415-add-strings) |
+| [0443-string-compression](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 ## Dynamic Programming
