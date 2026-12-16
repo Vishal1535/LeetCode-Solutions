@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
+| [1143-longest-common-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [1143-longest-common-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Tree
 |  |
@@ -271,4 +273,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
