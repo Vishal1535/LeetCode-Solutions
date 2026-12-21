@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0874-walking-robot-simulation](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0874-walking-robot-simulation) |
 | [0875-koko-eating-bananas](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+| [0891-sum-of-subsequence-widths](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0891-sum-of-subsequence-widths) |
 | [1207-unique-number-of-occurrences](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0881-boats-to-save-people](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+| [0891-sum-of-subsequence-widths](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0891-sum-of-subsequence-widths) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [0523-continuous-subarray-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
+| [0891-sum-of-subsequence-widths](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0891-sum-of-subsequence-widths) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Newton's Method
 |  |
