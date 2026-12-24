@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0891-sum-of-subsequence-widths](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0891-sum-of-subsequence-widths) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0948-bag-of-tokens](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0948-bag-of-tokens) |
 | [1207-unique-number-of-occurrences](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0891-sum-of-subsequence-widths](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0891-sum-of-subsequence-widths) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0948-bag-of-tokens](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0948-bag-of-tokens) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0881-boats-to-save-people](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+| [0948-bag-of-tokens](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0948-bag-of-tokens) |
 ## Binary Search
 |  |
 | ------- |
@@ -360,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0881-boats-to-save-people](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+| [0948-bag-of-tokens](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0948-bag-of-tokens) |
 ## Timsort
 |  |
 | ------- |
