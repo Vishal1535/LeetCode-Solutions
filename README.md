@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 | [0202-happy-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0290-word-pattern) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
+| [0126-word-ladder-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0290-word-pattern](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0392-is-subsequence) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0322-coin-change) |
 ## Combinatorics
@@ -370,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
+| [0126-word-ladder-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -436,4 +440,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
