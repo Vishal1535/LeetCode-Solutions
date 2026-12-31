@@ -288,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0089-gray-code) |
 | [0202-happy-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0326-power-of-three) |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0089-gray-code](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0089-gray-code) |
 | [0268-missing-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0342-power-of-four) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
+| [0089-gray-code](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0089-gray-code) |
 | [0126-word-ladder-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 ## Pigeonhole Principle
 |  |
