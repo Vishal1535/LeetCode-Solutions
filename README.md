@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0594-longest-harmonious-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0594-longest-harmonious-subsequence) |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
 | [0692-top-k-frequent-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0746-min-cost-climbing-stairs](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0845-longest-mountain-in-array](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0845-longest-mountain-in-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0523-continuous-subarray-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0594-longest-harmonious-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0594-longest-harmonious-subsequence) |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
 | [0692-top-k-frequent-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0874-walking-robot-simulation](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0874-walking-robot-simulation) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0893-groups-of-special-equivalent-strings) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
 | [0692-top-k-frequent-words](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1143-longest-common-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
 | [0746-min-cost-climbing-stairs](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0845-longest-mountain-in-array](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0871-minimum-number-of-refueling-stops) |
@@ -379,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0342-power-of-four) |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
 ## Simulation
 |  |
 | ------- |
@@ -395,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0089-gray-code) |
 | [0126-word-ladder-ii](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -472,4 +478,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+## Memoization
+|  |
+| ------- |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
+## Bitmask
+|  |
+| ------- |
+| [0691-stickers-to-spell-word](https://github.com/Vishal1535/LeetCode-Solutions/tree/master/0691-stickers-to-spell-word) |
 <!---LeetCode Topics End-->
